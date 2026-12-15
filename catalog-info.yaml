@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: helmcharts
+  title: Whalebone Helm charts
+  description: Helm repository with the wb-resolver chart that customers use to install the Whalebone DNS resolver in their own Kubernetes cluster.
+  annotations:
+    github.com/project-slug: whalebone/helmcharts
+spec:
+  type: library
+  lifecycle: production
+  owner: sky
+  system: gitops-infrastructure
